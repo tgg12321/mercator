@@ -16,6 +16,7 @@ public unsafe partial class ThreadStartsTests
 
     [Test]
     [Category("Slow")]
+    [Category("Timed")]
     public void WaitUntilEveryThreadHasBegun_WhileABusyProcessorHoldsOneBack_ReturnsAfterItRan()
     {
         if (!OperatingSystem.IsWindows())
